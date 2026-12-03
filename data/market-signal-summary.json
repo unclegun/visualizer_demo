@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-01T07:37:17Z",
-  "marketDate": "2026-12-01",
+  "generatedAt": "2026-12-03T09:12:04Z",
+  "marketDate": "2026-12-03",
   "sourceNote": "Generated from free/public delayed data sources. Verify all data before acting. Not financial advice.",
   "marketBias": {
     "label": "Risk-Off",
-    "score": 23,
+    "score": 0,
     "reasoning": [
-      "Penny stock avg score is 38.0/100 (subdued).",
-      "Average relative volume is 1.51\u00d7 (moderate).",
+      "No penny stock data available.",
       "Prediction market data unavailable."
     ]
   },
@@ -15,87 +14,12 @@
     "action": "Avoid",
     "summary": "Most signals are negative or absent; risk-off posture recommended today."
   },
-  "topPennyStocks": [
-    {
-      "ticker": "OCGN",
-      "companyName": "OCGN",
-      "score": 42,
-      "confidence": "Weak Signal",
-      "latestPrice": 0.737,
-      "percentChange": -5.87,
-      "fiveDayChange": -4.04,
-      "twentyDayChange": 4.84,
-      "volume": 22350100,
-      "averageVolume": 8525560,
-      "relativeVolume": 2.62,
-      "rsi": 40.9,
-      "sma5": 0.8162,
-      "sma20": 0.8261,
-      "volatility": 1.0999,
-      "entryZone": {
-        "low": 0.7296,
-        "high": 0.7444
-      },
-      "stopLoss": 0.6604,
-      "target": 0.8902,
-      "riskLevel": "High",
-      "suggestedAction": "Avoid \u2013 insufficient signal quality",
-      "justification": [
-        "Relative volume is 2.62\u00d7 average.",
-        "RSI (40.9) is in a healthy range."
-      ],
-      "warnings": [
-        "Free data may be delayed."
-      ],
-      "momentumScore": 0,
-      "liquidityScore": 26,
-      "riskScore": 16,
-      "marketDate": "2026-11-30",
-      "rank": 1
-    },
-    {
-      "ticker": "BNGO",
-      "companyName": "BNGO",
-      "score": 34,
-      "confidence": "Insufficient Signal",
-      "latestPrice": 0.88,
-      "percentChange": 2.33,
-      "fiveDayChange": 7.32,
-      "twentyDayChange": -23.48,
-      "volume": 102600,
-      "averageVolume": 253765,
-      "relativeVolume": 0.4,
-      "rsi": 36.1,
-      "sma5": 0.844,
-      "sma20": 1.0065,
-      "volatility": 0.8191,
-      "entryZone": {
-        "low": 0.8712,
-        "high": 0.8888
-      },
-      "stopLoss": 0.8119,
-      "target": 1.0162,
-      "riskLevel": "High",
-      "suggestedAction": "Avoid \u2013 insufficient signal quality",
-      "justification": [
-        "Short-term (5-day) momentum is positive.",
-        "Price is above SMA5."
-      ],
-      "warnings": [
-        "Free data may be delayed."
-      ],
-      "momentumScore": 18,
-      "liquidityScore": 0,
-      "riskScore": 16,
-      "marketDate": "2026-11-30",
-      "rank": 2
-    }
-  ],
+  "topPennyStocks": [],
   "topPredictionMarkets": [],
   "combinedSignals": [
     {
       "label": "Small-cap momentum",
-      "score": 38,
+      "score": 0,
       "interpretation": "Penny stock momentum is subdued or data is limited."
     },
     {
@@ -105,7 +29,7 @@
     },
     {
       "label": "Volume breadth",
-      "score": 37,
+      "score": 25,
       "interpretation": "Volume is near or below average; lower conviction."
     }
   ],
