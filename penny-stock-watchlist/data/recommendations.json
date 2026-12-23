@@ -1,6 +1,136 @@
 {
-  "generatedAt": "2026-12-22T15:15:49Z",
-  "marketDate": "2026-12-22",
+  "generatedAt": "2026-12-23T15:12:43Z",
+  "marketDate": "2026-12-23",
   "disclaimer": "This is NOT financial advice. All data may be delayed. Penny stocks are highly speculative and most retail traders lose money. This tool is for educational and research purposes only. Do not make trading decisions based solely on this data. Always do your own research and consult a licensed financial advisor.",
-  "recommendations": []
+  "recommendations": [
+    {
+      "ticker": "OCGN",
+      "score": 46,
+      "price": 0.8404,
+      "percentChange": 4.4,
+      "volume": 898912,
+      "averageVolume": 14541625,
+      "relativeVolume": 0.06,
+      "rsi": 47.2,
+      "volatility": 1.3689,
+      "sma5": 0.8099,
+      "sma20": 0.903,
+      "gapPct": 2.6,
+      "momentumScore": 18,
+      "liquidityScore": 7,
+      "riskScore": 16,
+      "entryZone": "0.83 \u2013 0.85",
+      "stopLoss": 0.73,
+      "target": 1.06,
+      "riskLevel": "High",
+      "reasons": [
+        "Up 4.4% on the day",
+        "Short-term (5-day) momentum is positive",
+        "Price is above the 5-day moving average",
+        "RSI (47.2) is in a healthy range",
+        "Positive opening gap (2.6%)"
+      ],
+      "warnings": [
+        "Penny stocks are highly volatile and speculative",
+        "Recommendation uses free, possibly delayed data"
+      ],
+      "marketDate": "2026-12-23",
+      "rank": 1
+    },
+    {
+      "ticker": "CLOV",
+      "score": 35,
+      "price": 4.05,
+      "percentChange": -5.59,
+      "volume": 240393,
+      "averageVolume": 3701269,
+      "relativeVolume": 0.06,
+      "rsi": 49.0,
+      "volatility": 0.562,
+      "sma5": 4.124,
+      "sma20": 3.9407,
+      "gapPct": -5.59,
+      "momentumScore": 14,
+      "liquidityScore": 4,
+      "riskScore": 22,
+      "entryZone": "4.01 \u2013 4.09",
+      "stopLoss": 3.83,
+      "target": 4.48,
+      "riskLevel": "Moderate",
+      "reasons": [
+        "Short-term (5-day) momentum is positive",
+        "Price is above the 20-day moving average",
+        "RSI (49.0) is in a healthy range"
+      ],
+      "warnings": [
+        "Penny stocks are highly volatile and speculative",
+        "Recommendation uses free, possibly delayed data"
+      ],
+      "marketDate": "2026-12-23",
+      "rank": 2
+    },
+    {
+      "ticker": "BNGO",
+      "score": 28,
+      "price": 0.9145,
+      "percentChange": -1.67,
+      "volume": 6944,
+      "averageVolume": 226442,
+      "relativeVolume": 0.03,
+      "rsi": 43.0,
+      "volatility": 1.036,
+      "sma5": 0.9089,
+      "sma20": 0.9402,
+      "gapPct": -2.15,
+      "momentumScore": 12,
+      "liquidityScore": 0,
+      "riskScore": 16,
+      "entryZone": "0.91 \u2013 0.92",
+      "stopLoss": 0.82,
+      "target": 1.09,
+      "riskLevel": "High",
+      "reasons": [
+        "Short-term (5-day) momentum is positive",
+        "Price is above the 5-day moving average",
+        "RSI (43.0) is in a healthy range"
+      ],
+      "warnings": [
+        "Penny stocks are highly volatile and speculative",
+        "Recommendation uses free, possibly delayed data"
+      ],
+      "marketDate": "2026-12-23",
+      "rank": 3
+    },
+    {
+      "ticker": "SEED",
+      "score": 27,
+      "price": 0.5124,
+      "percentChange": 2.48,
+      "volume": 6258,
+      "averageVolume": 30417,
+      "relativeVolume": 0.21,
+      "rsi": 40.3,
+      "volatility": 1.137,
+      "sma5": 0.5505,
+      "sma20": 0.5621,
+      "gapPct": 2.04,
+      "momentumScore": 6,
+      "liquidityScore": 0,
+      "riskScore": 16,
+      "entryZone": "0.51 \u2013 0.52",
+      "stopLoss": 0.46,
+      "target": 0.62,
+      "riskLevel": "High",
+      "reasons": [
+        "RSI (40.3) is in a healthy range",
+        "Positive opening gap (2.0%)"
+      ],
+      "warnings": [
+        "Penny stocks are highly volatile and speculative",
+        "Recommendation uses free, possibly delayed data"
+      ],
+      "marketDate": "2026-12-23",
+      "rank": 4
+    }
+  ]
 }
